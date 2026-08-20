@@ -10,9 +10,9 @@ const stats = [
 
 export default function About() {
   return (
-    <section id="about" className="py-24 px-6">
+    <section id="about" className="pt-12 pb-4 px-6">
       <div className="max-w-6xl mx-auto animate-on-scroll">
-        <div className="text-center mb-16">
+        <div className="text-center mb-6">
           <p className="text-sky-400 font-mono text-sm mb-2">// get_to_know_me()</p>
           <h2 className="text-4xl lg:text-5xl font-black text-white">About <span className="gradient-text">Me</span></h2>
         </div>
@@ -30,7 +30,7 @@ export default function About() {
               end-to-end deployments via Salesforce CLI. I'm deeply invested in the future of the
               platform — actively exploring <span className="text-sky-400">Agentforce</span> and AI-driven automation.
             </p>
-            <p className="text-slate-400 leading-relaxed mb-8">
+            <p className="text-slate-400 leading-relaxed mb-6">
               Beyond the code, I hold the <span className="text-amber-400 font-semibold">Ranger Rank</span> on Trailhead and have been
               recognized twice for exceptional delivery excellence at Tech Mahindra.
             </p>

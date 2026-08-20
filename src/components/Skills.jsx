@@ -31,9 +31,9 @@ const headCls = {
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-24 px-6 bg-gradient-to-b from-transparent to-slate-900/20">
+    <section id="skills" className="pt-12 pb-4 px-6 bg-gradient-to-b from-transparent to-slate-900/20">
       <div className="max-w-6xl mx-auto animate-on-scroll">
-        <div className="text-center mb-16">
+        <div className="text-center mb-6">
           <p className="text-sky-400 font-mono text-sm mb-2">// technical_expertise()</p>
           <h2 className="text-4xl lg:text-5xl font-black text-white">My <span className="gradient-text">Skills</span></h2>
         </div>

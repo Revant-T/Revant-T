@@ -14,9 +14,9 @@ const points = [
 
 export default function Experience() {
   return (
-    <section id="experience" className="py-24 px-6">
+    <section id="experience" className="pt-12 pb-4 px-6">
       <div className="max-w-6xl mx-auto animate-on-scroll">
-        <div className="text-center mb-16">
+        <div className="text-center mb-6">
           <p className="text-sky-400 font-mono text-sm mb-2">// work_history()</p>
           <h2 className="text-4xl lg:text-5xl font-black text-white">Work <span className="gradient-text">Experience</span></h2>
         </div>
