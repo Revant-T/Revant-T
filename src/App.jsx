@@ -27,6 +27,8 @@ function ScrollToTop() {
   ) : null
 }
 
+const Divider = () => <div className="section-divider" />
+
 export default function App() {
   // Scroll progress bar
   useEffect(() => {
@@ -34,10 +36,23 @@ export default function App() {
     const onScroll = () => {
       const scrolled = window.scrollY
       const total = document.documentElement.scrollHeight - window.innerHeight
-      bar.style.width = `${(scrolled / total) * 100}%`
+      if (bar) bar.style.width = `${(scrolled / total) * 100}%`
     }
     window.addEventListener('scroll', onScroll)
     return () => window.removeEventListener('scroll', onScroll)
+  }, [])
+
+  // Cursor glow
+  useEffect(() => {
+    const glow = document.getElementById('cursor-glow')
+    const onMove = (e) => {
+      if (glow) {
+        glow.style.left = `${e.clientX}px`
+        glow.style.top  = `${e.clientY}px`
+      }
+    }
+    window.addEventListener('mousemove', onMove)
+    return () => window.removeEventListener('mousemove', onMove)
   }, [])
 
   // Fade-in on scroll
@@ -57,13 +72,20 @@ export default function App() {
   return (
     <div className="min-h-screen bg-[#030712] text-slate-200">
       <div id="scroll-progress" />
+      <div id="cursor-glow" />
       <Navbar />
       <Hero />
+      <Divider />
       <About />
+      <Divider />
       <Skills />
+      <Divider />
       <Experience />
+      <Divider />
       <Projects />
+      <Divider />
       <Certifications />
+      <Divider />
       <Contact />
       <Footer />
       <ScrollToTop />

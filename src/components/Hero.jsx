@@ -104,28 +104,40 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Right — Photo */}
-        <div className="flex-shrink-0 relative">
-          <div className="relative w-64 h-64 lg:w-80 lg:h-80">
-            <div className="absolute inset-0 rounded-full border-2 border-sky-500/30 animate-spin" style={{ animationDuration: '8s' }} />
-            <div className="absolute inset-2 rounded-full border border-sky-400/20 animate-spin" style={{ animationDuration: '12s', animationDirection: 'reverse' }} />
-            <div className="absolute inset-4 rounded-full bg-sky-500/10 blur-xl" />
-            <img src="/photo.jpg" alt="Revant T"
-              className="absolute inset-6 w-[calc(100%-3rem)] h-[calc(100%-3rem)] rounded-full object-cover object-top border-2 border-sky-400/40" />
-          </div>
-          <div className="absolute -left-10 top-8 glass rounded-xl px-4 py-2 text-xs animate-float">
-            <div className="text-sky-400 font-bold text-lg">2.8+</div>
-            <div className="text-slate-400">Years Exp.</div>
-          </div>
-          <div className="absolute -right-10 bottom-8 glass rounded-xl px-4 py-2 text-xs animate-float" style={{ animationDelay: '2s' }}>
-            <div className="text-sky-400 font-bold text-lg">4</div>
-            <div className="text-slate-400">Certs</div>
-          </div>
-          <div className="absolute -right-6 top-4 glass rounded-xl px-3 py-2 text-xs animate-float" style={{ animationDelay: '4s' }}>
-            <div className="text-amber-400 font-bold">🏆 2</div>
-            <div className="text-slate-400">Awards</div>
-          </div>
-        </div>
+       {/* Right — Photo */}
+<div className="flex-shrink-0 relative">
+  <div className="relative w-56 h-56 lg:w-72 lg:h-72">
+    {/* Rotating outer ring */}
+    <div className="absolute inset-0 rounded-full border-2 border-sky-500/30 animate-spin" style={{ animationDuration: '8s' }} />
+    {/* Rotating inner ring */}
+    <div className="absolute inset-2 rounded-full border border-sky-400/20 animate-spin" style={{ animationDuration: '12s', animationDirection: 'reverse' }} />
+    {/* Glow blur */}
+    <div className="absolute inset-4 rounded-full bg-sky-500/10 blur-xl" />
+    {/* Photo */}
+    <div className="absolute inset-4 rounded-full overflow-hidden border border-sky-500/20">
+      <img
+        src="/photo.jpg"
+        alt="Revant T"
+        className="w-full h-full object-cover object-top"
+      />
+      <div className="absolute inset-0 bg-gradient-to-t from-sky-950/30 via-transparent to-transparent" />
+    </div>
+  </div>
+
+  {/* Floating badges */}
+  <div className="absolute -left-10 top-8 glass rounded-xl px-4 py-2 text-xs animate-float">
+    <div className="text-sky-400 font-bold text-lg">2.8+</div>
+    <div className="text-slate-400">Years Exp.</div>
+  </div>
+  <div className="absolute -right-10 bottom-8 glass rounded-xl px-4 py-2 text-xs animate-float" style={{ animationDelay: '2s' }}>
+    <div className="text-sky-400 font-bold text-lg">4</div>
+    <div className="text-slate-400">Certs</div>
+  </div>
+  <div className="absolute -right-6 top-4 glass rounded-xl px-3 py-2 text-xs animate-float" style={{ animationDelay: '4s' }}>
+    <div className="text-amber-400 font-bold">🏆 2</div>
+    <div className="text-slate-400">Awards</div>
+  </div>
+</div>
       </div>
 
       <a href="#about" className="absolute bottom-4 left-1/2 -translate-x-1/2 text-slate-600 hover:text-sky-400 transition-colors animate-bounce">

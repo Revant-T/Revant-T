@@ -25,7 +25,7 @@ export default function Contact() {
       const res = await fetch('https://formspree.io/f/maewvnvp', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ name: form.name, email: form.email, message: form.message }),
+        body: JSON.stringify({ Name: form.name, Email: form.email, Message: form.message }),
       })
       if (res.ok) {
         setStatus('success')
